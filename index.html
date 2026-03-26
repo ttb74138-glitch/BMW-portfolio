@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Portfolio | Sheer Driving Pleasure</title>
+    <meta name="description" content="BMW premium portfolio showcasing the ultimate driving machines. Explore M-Series, i-Series, and more.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="logo">
+            <svg viewBox="0 0 100 100" width="50" height="50">
+                <circle cx="50" cy="50" r="48" fill="white" stroke="#0066B1" stroke-width="2"/>
+                <path d="M50 50 L50 2 A48 48 0 0 1 98 50 Z" fill="#0066B1"/>
+                <path d="M50 50 L2 50 A48 48 0 0 1 50 2 Z" fill="white"/>
+                <path d="M50 50 L50 98 A48 48 0 0 1 2 50 Z" fill="#0066B1"/>
+                <path d="M50 50 L98 50 A48 48 0 0 1 50 98 Z" fill="white"/>
+                <circle cx="50" cy="50" r="30" fill="white" stroke="black" stroke-width="1"/>
+                <text x="50" y="38" font-family="Arial" font-size="12" text-anchor="middle" font-weight="bold">BMW</text>
+            </svg>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Asosiy</a></li>
+            <li><a href="#models">Modellar</a></li>
+            <li><a href="#features">Texnologiya</a></li>
+            <li><a href="#history">Tarix</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <div class="bg-text bg-text-1">ULTIMATE DRIVING</div>
+        <div class="bg-text bg-text-2">M PERFORMANCE</div>
+
+        <!-- Hero Section -->
+        <section id="hero" class="vh-100">
+            <div class="hero-bg">
+                <img src="assets/hero.png" alt="BMW M4 Competition">
+                <div class="overlay"></div>
+            </div>
+            <div class="hero-content container">
+                <h1 class="reveal-text">SHEER DRIVING <span class="highlight">PLEASURE</span></h1>
+                <p class="reveal-subtext">Mukammallik har bir detalda. BMW bilan kelajakni his eting. Bizning avtomobillarimiz nafaqat transport, balki muhandislik san'ati durdonasidir.</p>
+                <div class="hero-btns">
+                    <a href="#models" class="btn btn-primary">Modellarni ko'rish</a>
+                    <a href="#features" class="btn btn-outline">Texnologiyalar</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+        <!-- Models Section -->
+        <section id="models" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">BMW <span class="highlight">MODELLAR</span> QATORI</h2>
+                    <p>Har bir haydovchi uchun mos keladigan mukammal tanlov. Bizning modellarimiz dinamika va qulaylik uyg'unligidir.</p>
+                </div>
+                
+                <div class="model-grid">
+                    <!-- Model Card 1 -->
+                    <div class="model-card reveal" data-category="m-series">
+                        <div class="model-img">
+                            <img src="assets/m5_cs.png" alt="BMW M5 CS">
+                        </div>
+                        <div class="model-info">
+                            <h3>BMW M5 CS</h3>
+                            <p>Eng kuchli M-seriya vakili. 635 ot kuchi va 0-100 km/soat 3.0 soniyada. Yengil vaznli konstruksiya va ekstremal dinamika.</p>
+                            <div class="spec-list">
+                                <span>V8 Biturbo</span>
+                                <span>AWD</span>
+                                <span>Carbon Fiber</span>
+                            </div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+
+                    <!-- Model Card 2 -->
+                    <div class="model-card reveal delay-1" data-category="i-series">
+                        <div class="model-img">
+                            <img src="assets/ix_flow.png" alt="BMW iX Flow">
+                        </div>
+                        <div class="model-info">
+                            <h3>BMW iX Flow</h3>
+                            <p>Kelajak elektro-mobili. Dunyodagi birinchi rangini o'zgartiruvchi mashina. Barqaror rivojlanish va yuqori texnologiya.</p>
+                            <div class="spec-list">
+                                <span>Electric</span>
+                                <span>E-Ink Tech</span>
+                                <span>Sustainable</span>
+                            </div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Specs Table -->
+                <div class="specs-wrapper reveal-bottom">
+                    <h3 class="text-center">TEXNIK <span class="highlight">XARAKTERISTIKALAR</span> (M5 CS)</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td>Dvigatel</td>
+                            <td>4.4 L V8 Biturbo</td>
+                        </tr>
+                        <tr>
+                            <td>Quvvat</td>
+                            <td>635 ot kuchi (467 kW)</td>
+                        </tr>
+                        <tr>
+                            <td>0-100 km/soat</td>
+                            <td>3.0 soniya</td>
+                        </tr>
+                        <tr>
+                            <td>Maksimal tezlik</td>
+                            <td>305 km/soat</td>
+                        </tr>
+                        <tr>
+                            <td>Og'irligi</td>
+                            <td>1,825 kg</td>
+                        </tr>
+                        <tr>
+                            <td>Yoqilg'i sarfi</td>
+                            <td>11.3 l/100 km</td>
+                        </tr>
+                        <tr>
+                            <td>Transmissiya</td>
+                            <td>8-pog'onali M Steptronic</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Media Galereya -->
+        <section id="gallery" class="section-padding dark-bg">
+            <div class="container">
+                <h2 class="section-title">MEDIA <span class="highlight">GALEREYA</span></h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal"><img src="assets/hero.png" alt="Gallery 1"></div>
+                    <div class="gallery-item reveal"><img src="assets/m5_cs.png" alt="Gallery 2"></div>
+                    <div class="gallery-item reveal"><img src="assets/ix_flow.png" alt="Gallery 3"></div>
+                    <div class="gallery-item reveal"><img src="assets/hero.png" alt="Gallery 4"></div>
+                    <div class="gallery-item reveal"><img src="assets/m5_cs.png" alt="Gallery 5"></div>
+                    <div class="gallery-item reveal"><img src="assets/ix_flow.png" alt="Gallery 6"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Feature Section -->
+        <section id="features" class="section-padding">
+            <div class="container">
+                <div class="feature-layout">
+                    <div class="feature-text reveal-left">
+                        <h2 class="section-title">INNOVATSION <span class="highlight">TEXNOLOGIYALAR</span></h2>
+                        <div class="accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-header">ConnectedDrive</div>
+                                <div class="accordion-content">
+                                    <p>BMW ConnectedDrive siz va avtomobilingiz o'rtasidagi aqlli aloqani ta'minlaydi. Masofadan boshqarish va real vaqtda navigatsiya tizimi orqali yo'llardagi tirbandliklarni chetlab o'ting.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header">M XDrive</div>
+                                <div class="accordion-content">
+                                    <p>Aqlli to'liq uzatmalar tizimi. Maksimal tortish kuchi va dinamika har qanday yo'l sharoitida. Avtomobilni 100% orqa uzatmaga o'tkazish imkoniyati.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header">Laserlight</div>
+                                <div class="accordion-content">
+                                    <p>650 metrgacha yoritish masofasi. Kechki vaqtda ham kunduzgidek xavfsizlik. Aqlli diodlar qarshidan kelayotgan haydovchilarni ko'zini qamashtirmaydi.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-visual reveal-right">
+                        <div class="floating-box">
+                            <div class="box-content">
+                                <h4>M-PERFORMANCE</h4>
+                                <div class="stat">
+                                    <span class="value">3.0s</span>
+                                    <span class="label">Acceleration</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="value">635hp</span>
+                                    <span class="label">Power</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="section-padding dark-bg">
+            <div class="container">
+                <h2 class="section-title text-center">MIJOZLAR <span class="highlight">FIKRLARI</span></h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card reveal-bottom">
+                        <p>"BMW M5 CS haydash tajribasini butunlay o'zgartirdi. Bu shunchaki mashina emas, bu hayvon!"</p>
+                        <div class="user">- Jamshid Ahmedov</div>
+                    </div>
+                    <div class="testimonial-card reveal-bottom delay-1">
+                        <p>"iX Flow ning rang o'zgartirishi barchani hayratda qoldiradi. Kelajak texnologiyasi bugun bizda."</p>
+                        <div class="user">- Madina Ismoilova</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Section -->
+        <section id="engineering" class="section-padding">
+            <div class="container">
+                <div class="feature-layout invert">
+                    <div class="feature-visual reveal-left">
+                        <div class="engine-card">
+                            <div class="engine-specs">
+                                <h3>S58 ENGINE</h3>
+                                <p>3.0L Straight-Six with M TwinPower Turbo technology.</p>
+                                <div class="progress-bars">
+                                    <div class="progress-item">
+                                        <span>Torque</span>
+                                        <div class="bar"><div class="fill" style="width: 90%;"></div></div>
+                                    </div>
+                                    <div class="progress-item">
+                                        <span>Efficiency</span>
+                                        <div class="bar"><div class="fill" style="width: 75%;"></div></div>
+                                    </div>
+                                    <div class="progress-item">
+                                        <span>Response</span>
+                                        <div class="bar"><div class="fill" style="width: 95%;"></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-text reveal-right">
+                        <h2 class="section-title">MUHANDISLIK <span class="highlight">SAN'ATI</span></h2>
+                        <p>BMW poyga yo'llarida shakllangan. Bizning muhandislarimiz har bir millimetrni maksimal unumdorlik uchun optimallashtiradi.</p>
+                        <ul class="check-list">
+                            <li>Forged Crankshaft</li>
+                            <li>3D Printed Cylinder Head</li>
+                            <li>Two-Stage Fuel Injection</li>
+                            <li>M-Specific Lightweighting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Timeline -->
+        <section id="history" class="section-padding">
+            <div class="container">
+                <h2 class="section-title text-center">BIZNING <span class="highlight">TARIX</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item reveal-bottom">
+                        <div class="year">1916</div>
+                        <div class="event">BMW tashkil etilishi</div>
+                    </div>
+                    <div class="timeline-item reveal-bottom">
+                        <div class="year">1972</div>
+                        <div class="event">Birinchi BMW M bo'limi ochildi</div>
+                    </div>
+                    <div class="timeline-item reveal-bottom">
+                        <div class="year">2013</div>
+                        <div class="event">BMW i sub-brandi dunyo yuzini ko'rdi</div>
+                    </div>
+                    <div class="timeline-item reveal-bottom">
+                        <div class="year">2024</div>
+                        <div class="event">To'liq elektrlashtirish va raqamlashtirish davri</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="newsletter-card reveal">
+                    <h2>YANGILIKLARDAN <span class="highlight">XABARDOR</span> BO'LING</h2>
+                    <p>BMW haqidagi so'nggi xabarlar va maxsus takliflarni birinchilardan bo'lib oling.</p>
+                    <div class="newsletter-flex">
+                        <input type="email" placeholder="Email manzilingiz">
+                        <button class="btn-round">Obuna bo'lish</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding dark-bg">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <h2>SIZNING <span class="highlight">ORZUNGIZDAGI</span> BMW</h2>
+                    <p>Biz bilan bog'laning va test-drive uchun ro'yxatdan o'ting. Sizning sayohatingiz shu yerdan boshlanadi.</p>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ismingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Xabaringiz" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>BMW PORTFOLIO</h3>
+                    <p>Dunyodagi eng yaxshi haydash tajribasi.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Menyu</h4>
+                    <ul>
+                        <li><a href="#hero">Asosiy</a></li>
+                        <li><a href="#models">Modellar</a></li>
+                        <li><a href="#features">Texnologiya</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Bizni kuzating</h4>
+                    <div class="social-icons">
+                        <!-- Icons can be added -->
+                    </div>
+                </div>
+            </div>
+            <div class="copyright text-center">
+                <p>&copy; 2024 BMW Portfolio. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
